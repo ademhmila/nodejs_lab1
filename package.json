@@ -1,0 +1,16 @@
+{
+  "name": "lab1-nodejs",
+  "version": "1.0.0",
+  "description": "Node.js Lab 1 - Async Programming Examples",
+  "main": "Lab1_EventLoop.js",
+  "scripts": {
+    "dev": "node Lab1_EventLoop.js",
+    "callbacks": "node Lab1_Callbacks.js",
+    "promises": "node Lab1_promises.js",
+    "chaining": "node Lab1_Promises_Chaining.js",
+    "async-await": "node Lab1_AsyncAwait.js",
+    "multiple-events": "node Lab1_Async_MultipleEvents.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
